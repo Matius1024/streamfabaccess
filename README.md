@@ -2,11 +2,11 @@
 
 Dodatek do czytnika ekranu [NVDA](https://www.nvaccess.org/), który poprawia dostępność programu **StreamFab** (StreamFab64.exe) dla osób niewidomych.
 
-Aktualna wersja: **0.6.8**.
+Aktualna wersja: **0.6.9**.
 
 ## Pobieranie i instalacja
 
-1. Pobierz najnowszą wersję (0.6.8): [streamfabaccess.nvda-addon](https://github.com/Matius1024/streamfabaccess/releases/latest/download/streamfabaccess.nvda-addon) (link zawsze prowadzi do najnowszego wydania; wcześniejsze wersje są w zakładce [Releases](../../releases)).
+1. Pobierz najnowszą wersję (0.6.9): [streamfabaccess.nvda-addon](https://github.com/Matius1024/streamfabaccess/releases/latest/download/streamfabaccess.nvda-addon) (link zawsze prowadzi do najnowszego wydania; wcześniejsze wersje są w zakładce [Releases](../../releases)).
 2. Otwórz go (Enter w Eksploratorze), potwierdź instalację i uruchom ponownie NVDA.
 
 Wymagany NVDA 2024.1 lub nowszy (testowano z NVDA 2026.3 i StreamFab 7.0.5.7 na Windows 11).
@@ -102,11 +102,19 @@ Okno aktualizacji nie przepuszcza Tab do przycisków, dlatego działa w nim wła
 | Enter, Enter numeryczny lub Spacja | Akcja bieżącego elementu: naciśnij przycisk, przełącz pole beta, otwórz historię zmian, przeczytaj tabelę; na polu „Co nowego” otwiera okno do czytania (jak Ctrl+Shift+I) |
 | Ctrl+Shift+H | Wszystkie skróty okna aktualizacji |
 
+### Instalator aktualizacji (StreamFab_x64_setup.exe)
+
+Po Uaktualnij teraz i oknie kontroli konta StreamFab uruchamia własny instalator, który sam się instaluje i po około minucie zamyka. Jego okno nie ma żadnych elementów, więc postępu nie da się odczytać. Wtyczka globalna `streamFabInstaller.py` ogłasza pojawienie się i zamknięcie instalatora, a Ctrl+Shift+R przy otwartym instalatorze mówi, że instalacja trwa.
+
 ### Zmiana skrótów
 
 Każdy skrót obu modułów ma polski opis i można go zmienić w NVDA: Ustawienia → Zdarzenia wejścia → kategoria „StreamFab dostęp” (wspólna dla obu modułów). Skróty modułu widać tam tylko wtedy, gdy okno Zdarzeń wejścia otworzysz przy aktywnym StreamFab (skróty StreamFab) albo przy aktywnym oknie aktualizacji (skróty okna aktualizacji). Tab, Shift+Tab, strzałki, Spacja i Escape (a w oknie Licencja także Enter) w StreamFab mają przypisany klawisz tylko wtedy, gdy w StreamFab jest otwarte okno, a otwieranie listy języków widać, gdy fokus jest na liście Język audio lub Napisy.
 
 Pełna dokumentacja: [addon/doc/pl/readme.html](addon/doc/pl/readme.html) (dostępna też w Menedżerze dodatków NVDA).
+
+## Co nowego w 0.6.9
+
+- Instalator aktualizacji StreamFab (StreamFab_x64_setup.exe), który uruchamia się po Uaktualnij teraz, nie był czytany. Teraz NVDA ogłasza jego pojawienie się i zamknięcie, a Ctrl+Shift+R przy otwartym instalatorze mówi, że instalacja trwa. Okno instalatora nie ma żadnych elementów, więc postępu nie da się odczytać.
 
 ## Co nowego w 0.6.8
 
@@ -149,6 +157,7 @@ Rename-Item streamFabDostep.zip streamFabDostep.nvda-addon
 - `addon/manifest.ini` — opis dodatku dla NVDA
 - `addon/appModules/streamfab64.py` — moduł aplikacji dla StreamFab64.exe (UI Automation, wątek roboczy)
 - `addon/appModules/streamupdate.py` — moduł aplikacji dla StreamUpdate.exe (okno aktualizacji)
+- `addon/globalPlugins/streamFabInstaller.py` — wtyczka globalna: ogłasza instalator aktualizacji (StreamFab_x64_setup.exe), z którego NVDA nie dostaje zdarzeń
 - `addon/doc/pl/readme.html` — dokumentacja (`addon/doc/en/readme.html` ma tę samą treść po polsku)
 
 ## Znane ograniczenia

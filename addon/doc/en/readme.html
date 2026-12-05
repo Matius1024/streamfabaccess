@@ -12,7 +12,7 @@ kbd { font-family: inherit; font-weight: bold; }
 </head>
 <body>
 <h1>StreamFab dostęp</h1>
-<p>Wersja 0.6.8. Dodatek do czytnika ekranu NVDA, który poprawia dostępność programu StreamFab (StreamFab64.exe) i jego okna aktualizacji (StreamUpdate.exe) dla osób niewidomych.</p>
+<p>Wersja 0.6.9. Dodatek do czytnika ekranu NVDA, który poprawia dostępność programu StreamFab (StreamFab64.exe) i jego okna aktualizacji (StreamUpdate.exe) dla osób niewidomych.</p>
 
 <h2>Spis treści</h2>
 <ul>
@@ -185,6 +185,8 @@ kbd { font-family: inherit; font-weight: bold; }
 <tr><td><kbd>Enter</kbd>, <kbd>Enter</kbd> na klawiaturze numerycznej lub <kbd>Spacja</kbd></td><td>Akcja bieżącego elementu cyklu Tab: naciska przycisk, przełącza pole beta, otwiera historię zmian, czyta tabelę wersji, a na polu „Co nowego” otwiera okno do czytania (jak <kbd>Ctrl+Shift+I</kbd>).</td></tr>
 <tr><td><kbd>Ctrl+Shift+H</kbd></td><td>Czyta wszystkie skróty okna aktualizacji.</td></tr>
 </table>
+<h3 id="instalator">Instalator aktualizacji (StreamFab_x64_setup.exe)</h3>
+<p>Po naciśnięciu Uaktualnij teraz i zatwierdzeniu okna kontroli konta StreamFab uruchamia własny instalator. Instaluje się on sam i po mniej więcej minucie zamyka, a następnie StreamFab uruchamia się ponownie. Okno instalatora jest rysowane bez żadnych elementów, więc nie da się odczytać postępu. Dodatek ogłasza pojawienie się instalatora i jego zamknięcie. Gdy instalator jest otwarty, <kbd>Ctrl+Shift+R</kbd> mówi, że instalacja trwa.</p>
 
 <h2 id="okno-pobierania">Okno pobierania serialu lub filmu</h2>
 <ul>
@@ -205,6 +207,10 @@ kbd { font-family: inherit; font-weight: bold; }
 </ul>
 
 <h2 id="zmiany">Historia zmian</h2>
+<h3>0.6.9</h3>
+<ul>
+<li>Instalator aktualizacji StreamFab (StreamFab_x64_setup.exe), który uruchamia się po Uaktualnij teraz, nie był czytany. Teraz NVDA ogłasza jego pojawienie się i zamknięcie, a Ctrl+Shift+R przy otwartym instalatorze mówi, że instalacja trwa. Okno instalatora nie ma żadnych elementów, więc postępu nie da się odczytać.</li>
+</ul>
 <h3>0.6.8</h3>
 <ul>
 <li>Około 730 angielskich napisów StreamFab, których brakuje w polskim tłumaczeniu programu (pliki QLanguage), jest czytanych po polsku: przyciski, etykiety, komunikaty, ustawienia, okna AI Subtitle, historia pobierania i nazwy rzadszych języków. Napisy z liczbami (np. „12 videos found”) też są tłumaczone. Nazwy serwisów i produktów (Netflix, Disney+, UHD Ripper) zostają oryginalne, a tekst stron w przeglądarce StreamFab nie jest zmieniany. 121 napisów pochodzi z oficjalnego polskiego tłumaczenia StreamFab z innych okien.</li>
